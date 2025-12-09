@@ -1,0 +1,28 @@
+<svg viewBox="0 0 400 450" xmlns="http://www.w3.org/2000/svg">
+  <!-- Head outline with dark stroke -->
+  <path d="M 80 100 Q 70 80 90 60 L 150 40 Q 180 35 200 50 L 220 80 L 230 150 L 220 200 L 200 240 Q 180 260 150 270 L 100 270 Q 70 260 60 220 L 50 150 Z" fill="#F4A08A" stroke="#2C3E50" stroke-width="3" stroke-linejoin="round"/>
+  
+  <!-- Head dark side - pink -->
+  <path d="M 80 100 Q 70 120 70 160 Q 65 200 80 230 L 100 270 Q 70 260 60 220 L 50 150 Z" fill="#E85D7D" stroke="none"/>
+  
+  <!-- Brain circle background - light blue with stroke -->
+  <circle cx="160" cy="140" r="75" fill="#A8D8F0" stroke="#2C3E50" stroke-width="3"/>
+  
+  <!-- Brain element 1 - yellow curved -->
+  <path d="M 120 110 Q 135 90 160 95 Q 175 100 180 125" fill="#FFF59D" stroke="none"/>
+  
+  <!-- Brain element 2 - light blue wavy -->
+  <path d="M 125 140 Q 140 135 160 145 Q 175 155 185 170" stroke="#90CAF9" stroke-width="10" fill="none" stroke-linecap="round"/>
+  
+  <!-- Brain element 3 - yellow section -->
+  <ellipse cx="155" cy="165" rx="28" ry="20" fill="#FFF59D" stroke="none"/>
+  
+  <!-- Checkmark circle - light green with dark stroke -->
+  <circle cx="245" cy="95" r="40" fill="#81C784" stroke="#2C3E50" stroke-width="3"/>
+  
+  <!-- Checkmark mark in white -->
+  <path d="M 228 105 L 242 120 L 265 90" stroke="white" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Arabic text "خليك واعي" -->
+  <text x="200" y="320" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#2C3E50" text-anchor="middle" direction="rtl">خليك واعي</text>
+</svg>

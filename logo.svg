@@ -1,0 +1,24 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Head outline -->
+  <path d="M 60 40 Q 50 60 50 80 Q 50 140 90 150 Q 110 155 110 155 Q 130 155 150 140 Q 170 120 170 80 Q 170 60 160 40 Q 140 20 100 20 Q 80 20 60 40 Z" fill="#F4A9A8" stroke="#2C3E50" stroke-width="3" stroke-linejoin="round"/>
+  
+  <!-- Left side darker -->
+  <path d="M 60 40 Q 50 60 50 80 Q 50 130 80 145 L 80 40 Q 75 30 60 40 Z" fill="#E85A7B" opacity="0.9"/>
+  
+  <!-- Brain container -->
+  <ellipse cx="100" cy="80" rx="45" ry="50" fill="#A8D8F0" stroke="#2C3E50" stroke-width="2.5"/>
+  
+  <!-- Brain sections -->
+  <path d="M 75 60 Q 80 50 90 55 Q 95 60 90 75 Q 85 70 75 60" fill="#FFEB9C" stroke="#2C3E50" stroke-width="1.5"/>
+  <path d="M 110 50 Q 120 45 125 60 Q 120 70 110 65 Q 105 55 110 50" fill="#FFEB9C" stroke="#2C3E50" stroke-width="1.5"/>
+  <path d="M 85 85 Q 95 90 110 85 Q 115 80 110 70 Q 100 75 85 85" fill="#FFEB9C" stroke="#2C3E50" stroke-width="1.5"/>
+  
+  <!-- Checkmark circle -->
+  <circle cx="130" cy="55" r="22" fill="#A8D8F0" stroke="#2C3E50" stroke-width="2.5"/>
+  
+  <!-- Checkmark -->
+  <path d="M 122 55 L 128 62 L 138 48" stroke="#2C3E50" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Text below -->
+  <text x="100" y="175" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#2C3E50" letter-spacing="1">خليك واعي</text>
+</svg>
